@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Lab3Eloan",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/Lab3Eloan/bin/Debug/net8.0/Lab3Eloan.dll",
+      "cwd": "${workspaceFolder}/Lab3Eloan",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    }
+  ]
+}

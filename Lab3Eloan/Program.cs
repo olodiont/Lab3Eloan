@@ -7,6 +7,9 @@ namespace Lab3Eloan
     {
         static void Main(string[] args)
         {
+            // Show special characters (like the currency symbol) correctly
+            Console.OutputEncoding = System.Text.Encoding.UTF8;
+
             // ===== 1) Data Types =====
             Console.WriteLine("===== Data Types =====");
             string studentName = "Alex";
